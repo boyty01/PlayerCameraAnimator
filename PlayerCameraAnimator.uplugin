@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "PlayerCameraAnimator",
+	"Description": "component for handling player camera movements in response to events. Movement / hits etc.",
+	"Category": "Other",
+	"CreatedBy": "DMTesseracT Ltd",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "PlayerCameraAnimator",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
